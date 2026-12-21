@@ -1,0 +1,313 @@
+{
+  "schema_version": 1,
+  "settings": {
+    "preset": "domino",
+    "students": 372,
+    "seed": 251,
+    "demand": "skewed",
+    "policy": "fcfs",
+    "queue": "heap",
+    "drop_rate": 10,
+    "domino": true,
+    "cutoff_week": 9
+  },
+  "timetable": {
+    "source": "Hand-traced three-offering fixture",
+    "version": "trace-1",
+    "verified": false,
+    "offerings": [
+      {
+        "id": "VAR",
+        "title": "Virtual & Augmented Reality",
+        "group": "Elective",
+        "capacity": 1,
+        "color": "#60E6C6",
+        "slots": [
+          {
+            "day": "Mon",
+            "start": "09:00",
+            "end": "10:30"
+          },
+          {
+            "day": "Wed",
+            "start": "09:00",
+            "end": "10:30"
+          }
+        ]
+      },
+      {
+        "id": "RL",
+        "title": "Reinforcement Learning",
+        "group": "Elective",
+        "capacity": 1,
+        "color": "#AFA3FF",
+        "slots": [
+          {
+            "day": "Mon",
+            "start": "11:00",
+            "end": "12:30"
+          },
+          {
+            "day": "Wed",
+            "start": "11:00",
+            "end": "12:30"
+          }
+        ]
+      },
+      {
+        "id": "QC",
+        "title": "Quantum Computing",
+        "group": "Elective",
+        "capacity": 1,
+        "color": "#77C9FF",
+        "slots": [
+          {
+            "day": "Tue",
+            "start": "09:00",
+            "end": "10:30"
+          },
+          {
+            "day": "Thu",
+            "start": "09:00",
+            "end": "10:30"
+          }
+        ]
+      }
+    ]
+  },
+  "students": [
+    {
+      "id": 1,
+      "choices": [
+        "VAR",
+        "RL",
+        "QC"
+      ],
+      "arrival": 1,
+      "cgpa": 385,
+      "busy": [],
+      "eligible": [
+        "QC",
+        "RL",
+        "VAR"
+      ]
+    },
+    {
+      "id": 2,
+      "choices": [
+        "VAR",
+        "RL",
+        "QC"
+      ],
+      "arrival": 2,
+      "cgpa": 370,
+      "busy": [],
+      "eligible": [
+        "QC",
+        "RL",
+        "VAR"
+      ]
+    },
+    {
+      "id": 3,
+      "choices": [
+        "RL",
+        "QC",
+        "VAR"
+      ],
+      "arrival": 3,
+      "cgpa": 355,
+      "busy": [],
+      "eligible": [
+        "QC",
+        "RL",
+        "VAR"
+      ]
+    },
+    {
+      "id": 4,
+      "choices": [
+        "QC",
+        "RL",
+        "VAR"
+      ],
+      "arrival": 4,
+      "cgpa": 340,
+      "busy": [],
+      "eligible": [
+        "QC",
+        "RL",
+        "VAR"
+      ]
+    }
+  ],
+  "drops": [
+    {
+      "student": 1,
+      "week": 3,
+      "tick": 0
+    }
+  ],
+  "events": [
+    {
+      "kind": "assign",
+      "student": 1,
+      "offering": "VAR",
+      "previous": null,
+      "rank": 1,
+      "week": 0,
+      "chain": null,
+      "reason": null
+    },
+    {
+      "kind": "skip",
+      "student": 1,
+      "offering": "RL",
+      "previous": null,
+      "rank": 2,
+      "week": 0,
+      "chain": null,
+      "reason": "already-seated"
+    },
+    {
+      "kind": "skip",
+      "student": 1,
+      "offering": "QC",
+      "previous": null,
+      "rank": 3,
+      "week": 0,
+      "chain": null,
+      "reason": "already-seated"
+    },
+    {
+      "kind": "assign",
+      "student": 2,
+      "offering": "RL",
+      "previous": null,
+      "rank": 2,
+      "week": 0,
+      "chain": null,
+      "reason": null
+    },
+    {
+      "kind": "skip",
+      "student": 2,
+      "offering": "QC",
+      "previous": null,
+      "rank": 3,
+      "week": 0,
+      "chain": null,
+      "reason": "already-seated"
+    },
+    {
+      "kind": "assign",
+      "student": 3,
+      "offering": "QC",
+      "previous": null,
+      "rank": 2,
+      "week": 0,
+      "chain": null,
+      "reason": null
+    },
+    {
+      "kind": "drop",
+      "student": 1,
+      "offering": "VAR",
+      "previous": null,
+      "rank": 1,
+      "week": 3,
+      "chain": 1,
+      "reason": null
+    },
+    {
+      "kind": "upgrade",
+      "student": 2,
+      "offering": "VAR",
+      "previous": "RL",
+      "rank": 1,
+      "week": 3,
+      "chain": 1,
+      "reason": null,
+      "eligible_queue": [
+        {
+          "student": 2,
+          "rank": 1,
+          "seated_in": "RL"
+        },
+        {
+          "student": 4,
+          "rank": 3,
+          "seated_in": null
+        }
+      ]
+    },
+    {
+      "kind": "upgrade",
+      "student": 3,
+      "offering": "RL",
+      "previous": "QC",
+      "rank": 1,
+      "week": 3,
+      "chain": 1,
+      "reason": null,
+      "eligible_queue": [
+        {
+          "student": 3,
+          "rank": 1,
+          "seated_in": "QC"
+        },
+        {
+          "student": 4,
+          "rank": 2,
+          "seated_in": null
+        }
+      ]
+    },
+    {
+      "kind": "assign",
+      "student": 4,
+      "offering": "QC",
+      "previous": null,
+      "rank": 1,
+      "week": 3,
+      "chain": 1,
+      "reason": null,
+      "eligible_queue": [
+        {
+          "student": 4,
+          "rank": 1,
+          "seated_in": null
+        }
+      ]
+    }
+  ],
+  "allocations": {
+    "VAR": [
+      2
+    ],
+    "RL": [
+      3
+    ],
+    "QC": [
+      4
+    ]
+  },
+  "waitlists": {
+    "VAR": [],
+    "RL": [],
+    "QC": []
+  },
+  "withdrawn": [
+    1
+  ],
+  "metrics": {
+    "total": 4,
+    "seated": 3,
+    "unseated": 0,
+    "withdrawn": 1,
+    "first_choice": 3,
+    "chains": [
+      3
+    ]
+  }
+}

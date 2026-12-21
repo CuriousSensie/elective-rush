@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "policies": [
+    {
+      "policy": "fcfs",
+      "metrics": {
+        "total": 372,
+        "seated": 300,
+        "unseated": 42,
+        "withdrawn": 30,
+        "first_choice": 198,
+        "chains": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "policy": "cgpa",
+      "metrics": {
+        "total": 372,
+        "seated": 300,
+        "unseated": 47,
+        "withdrawn": 25,
+        "first_choice": 207,
+        "chains": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "policy": "band",
+      "metrics": {
+        "total": 372,
+        "seated": 300,
+        "unseated": 45,
+        "withdrawn": 27,
+        "first_choice": 207,
+        "chains": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ]
+}

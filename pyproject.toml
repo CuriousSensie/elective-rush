@@ -1,0 +1,19 @@
+[project]
+name = "elective-rush"
+version = "1.0.0"
+description = "SEECS elective allocation simulator and priority queue experiments"
+requires-python = ">=3.12"
+dependencies = ["fastapi>=0.115,<1", "pydantic>=2.10,<3", "uvicorn>=0.34,<1", "matplotlib>=3.10,<4"]
+
+[project.scripts]
+elective-rush = "elective_rush.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["elective_rush*"]
+
+[tool.setuptools.package-data]
+elective_rush = ["demo-timetable.json"]
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"

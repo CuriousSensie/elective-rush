@@ -1,0 +1,13 @@
+{
+  "source": "Illustrative schedule based on the six proposal offerings. Meeting times are synthetic.",
+  "version": "demo-1",
+  "verified": false,
+  "offerings": [
+    {"id":"VAR","title":"Virtual & Augmented Reality","group":"Elective","capacity":50,"color":"#60E6C6","slots":[{"day":"Mon","start":"09:00","end":"10:30"},{"day":"Wed","start":"09:00","end":"10:30"}]},
+    {"id":"RL","title":"Reinforcement Learning","group":"Elective","capacity":50,"color":"#AFA3FF","slots":[{"day":"Mon","start":"11:00","end":"12:30"},{"day":"Wed","start":"11:00","end":"12:30"}]},
+    {"id":"QC","title":"Quantum Computing","group":"Elective","capacity":50,"color":"#77C9FF","slots":[{"day":"Tue","start":"09:00","end":"10:30"},{"day":"Thu","start":"09:00","end":"10:30"}]},
+    {"id":"LLM-A","title":"Large Language Models","group":"Group 1","capacity":50,"color":"#F1BB73","slots":[{"day":"Tue","start":"11:00","end":"12:30"},{"day":"Thu","start":"11:00","end":"12:30"}]},
+    {"id":"LLM-B","title":"Large Language Models","group":"Group 2","capacity":50,"color":"#FF98BC","slots":[{"day":"Mon","start":"14:00","end":"15:30"},{"day":"Wed","start":"14:00","end":"15:30"}]},
+    {"id":"LLM-C","title":"Large Language Models","group":"Group 3","capacity":50,"color":"#B7D980","slots":[{"day":"Tue","start":"14:00","end":"15:30"},{"day":"Thu","start":"14:00","end":"15:30"}]}
+  ]
+}
